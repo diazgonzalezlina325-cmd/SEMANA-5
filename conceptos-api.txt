@@ -1,0 +1,9 @@
+Una ruta POST sirve para recibir información enviada por los usuarios y guardarla o procesarla en el servidor. Por ejemplo, cuando una persona llena un formulario y envía datos, la ruta POST recibe esa información.
+En una aplicación comunitaria podría servir para:
+
+Registrar nuevos usuarios
+Enviar reportes de problemas en la comunidad
+Publicar alertas o noticias
+Guardar comentarios o sugerencias de los ciudadanos
+
+De esta manera, la comunidad puede compartir información de forma organizada y rápida.

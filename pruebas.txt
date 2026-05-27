@@ -1,0 +1,11 @@
+Ruta: /
+Respuesta: Servidor activo.
+Breve: Confirma que la aplicación está en ejecución.
+
+Ruta: /saludo
+Respuesta: Hola comunidad.
+Breve: Devuelve un saludo estático.
+
+Ruta: /mensaje/Lina
+Respuesta: Hola Lina.
+Breve: Devuelve un saludo personalizado usando el parámetro `nombre`.
